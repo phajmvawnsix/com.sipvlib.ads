@@ -1,0 +1,41 @@
+{
+    "name": "SiPV.Ads",
+    "rootNamespace": "",
+    "references": [
+        "SiPV.Config",
+        "SiPV.Event",
+        "SiPV.Debugging",
+        "SiPV.UserData",
+        "SiPV.Utilities",
+        "GUID:f51ebe6a0ceec4240a699833d6309b23",
+        "GUID:760a4c7888534400e882b82c5b3fba06",
+        "GUID:21b0c8d1703a94250bfac916590cea4f",
+        "SiPV.AntiCheat",
+        "GUID:e4694b5afccdad34cad19798e8c42e94"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.google.ads.mobile",
+            "expression": "",
+            "define": "SIPV_ADS_ADMOB"
+        },
+        {
+            "name": "com.applovin.max.unity",
+            "expression": "",
+            "define": "SIPV_ADS_MAX"
+        },
+        {
+            "name": "com.unity.services.levelplay",
+            "expression": "",
+            "define": "SIPV_ADS_LEVELPLAY"
+        }
+    ],
+    "noEngineReferences": false
+}
