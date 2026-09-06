@@ -1,13 +1,17 @@
 {
   "name": "com.sipvlib.ads",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "SiPVLib Ads",
   "description": "A mediation-agnostic facade (AdsManager/AdsPlatformController) over AdMob, AppLovin MAX, and Unity LevelPlay ad networks, with config-driven rate-limiting, unlock-condition gating, and reward-fraud checks, where each network's real SDK calls are conditionally compiled via versionDefines based on installed ad SDK packages.",
-  "unity": "6000.3",
+  "unity": "2022.3",
   "author": {
     "name": "phajmvawnsix"
   },
   "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/phajmvawnsix/com.sipvlib.ads.git"
+  },
   "keywords": [
     "sipvlib",
     "ads"
